@@ -1,6 +1,6 @@
 # GRF — Master’s Thesis (In Progress)
 
-This repository contains the implementation and experimental framework for the **Generalized Robinson-Foulds (GRF)** metric, a method used for comparing phylogenetic trees. The project is being developed as part of a master’s thesis at the **Faculty of Applied Mathematics and Informatics (Mathos), University of Osijek**.
+This repository contains the implementation and experimental framework for the **Generalized Robinson-Foulds (GRF)** metric, a method used for comparing phylogenetic trees. The project is being developed as part of a master’s thesis at the **Faculty of Applied Mathematics and Informatics, Osijek**.
 
 ## About
 
