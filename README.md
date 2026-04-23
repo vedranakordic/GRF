@@ -93,6 +93,12 @@ python new_grf.py
 - Böcker, S., Canzar, S., Klau, G. W.  
   *The Generalized Robinson–Foulds Metric*, Bioinformatics, 2013
 
+- Borozan, L.  
+  *Combinatorial Optimization Algorithms for (Pseudo)Alignment in Bioinformatics*, PhD thesis, University of Zagreb, 2021
+
+- Borozan, L., Matijević, D., Canzar, S.  
+  *Properties of the Generalized Robinson-Foulds Metric*, MIPRO 2019, Opatija, Croatia, 2019
+
 ---
 
 ## 👩‍💻 Author
