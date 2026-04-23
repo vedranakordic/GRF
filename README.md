@@ -59,7 +59,7 @@ Measured metrics:
 ## Results
 
 - The implementation produces **consistent and symmetric results**
-- GRF successfully distinguishes structural differences between trees
+- GRF can detect differences between tree structures
 - Runtime increases with tree size due to the complexity of ILP
 - Memory usage remains stable for moderate input sizes
 
